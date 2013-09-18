@@ -8,5 +8,5 @@ Figaro makes it possible to express probabilistic models using the power of prog
 [Introduction to Figaro](https://github.com/p2t2/figaro/wiki/Introduction-to-Figaro): A very quick introduction to the Figaro Programming Language
 [Figaro User's Guide](https://github.com/p2t2/figaro/wiki/Figaro-Users-Guide): A tutorial and guide for developing and using Figaro
 [Demonstrations and Examples](https://github.com/p2t2/figaro/wiki/Demonstrations-and-Examples): An area for sharing and discussing applications, large and small, of Figaro
-Figaro Discussion Forum: Discussion of new features and development plans for Figaro
+[Figaro Discussion Forum](https://github.com/p2t2/figaro/wiki/Discuss-Figaro-Features,-Plans,-and-Suggestions): Discussion of new features and development plans for Figaro
 Contributor's Area: Topics of interest for developers contributing to the development of Figaro and Figaro algorithm libraries.
