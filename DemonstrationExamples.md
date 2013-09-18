@@ -1,1 +1,0 @@
-Under Construction: Page for linking to collected Figaro Examples
