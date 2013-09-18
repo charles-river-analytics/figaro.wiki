@@ -1,1 +1,0 @@
-Under Construction: Description of Figaro contributor's agreement
