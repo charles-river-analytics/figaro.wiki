@@ -1,1 +1,1 @@
-Under Construction: Lhttps://github.com/p2t2/figaro/wiki/FigaroUsersGuide/_edit#ocation for publication and continued development of the Figaro Tutorial
+Under Construction: Location for publication and continued development of the Figaro Tutorial
