@@ -5,3 +5,7 @@ Under Construction: Pages with information for Figaro contributors
 [Pull Request Policy](https://github.com/p2t2/figaro/wiki/Pull-Request-Policy)
 
 [Git](https://github.com/p2t2/figaro/wiki/Git)
+
+[Contributor's Forum](https://github.com/p2t2/figaro/wiki/Contributor's-Discussion-Forum)
+
+
