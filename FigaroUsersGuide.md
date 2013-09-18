@@ -1,1 +1,0 @@
-Under Construction: Location for publication and continued development of the Figaro Tutorial
