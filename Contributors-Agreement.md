@@ -2,3 +2,6 @@ The Figaro development team is committed to continuously improving and sharing t
 
 Please email a completed copy of the Contributor Agreement to Figaro@cra.com.
 
+
+NOTE: I am getting a host for the form and will link to it shortly.
+
