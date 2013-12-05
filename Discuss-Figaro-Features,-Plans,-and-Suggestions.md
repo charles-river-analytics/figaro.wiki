@@ -1,1 +1,1 @@
-Under Construction: Open forum for discussing Figaro Programming Language futures above the details of implementation. May overlap with forums on com.cra.com/p2t2.
+Open forum for discussing Figaro Programming Language features and addressing implementation questions, plans, and suggestions. May overlap with forums on com.cra.com/p2t2.
