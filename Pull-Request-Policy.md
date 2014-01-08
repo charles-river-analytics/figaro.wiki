@@ -2,7 +2,7 @@ The Figaro team is concerned that the interests of Figaro users and contributors
 
 1) Contributors must complete and submit a [Contributor Agreement](https://github.com/p2t2/figaro/wiki/Contributors-Agreement) before any pull requests will be processed. Please email completed forms to P2T2@cra.com. You will be contacted when the agreement has been processed.
 
-2) All pull requests should be atomic: Each pull request should apply to one feature, correction, or enhancement that is documented in the Issues list. The pull request should document the issue number resolved.
+2) All pull requests will be atomic (i.e., committed or rolled back as a unit).  Each pull request should ideally apply to one feature, correction, or enhancement that must be documented in the Issues list. The pull request will document the issue number(s) resolved.
      
 3) All pull requests apply to the current development branch that is documented in the README.md file on the Figaro project home page. 
      
