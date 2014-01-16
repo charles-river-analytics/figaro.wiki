@@ -1,4 +1,5 @@
-All Scala source code files must follow this general outline:
+All Scala source code files will follow these conventions :
+
 
 1) Comment Convention
 
@@ -41,29 +42,44 @@ Use the three Scala comment types in the following ways.
 
   */
 
+
 3) Package Statement format
 
      package com.cra.figaro.XXX
+
 
 4) Import Statements
 
      import java.lang.IllegalArgumentException
 
-4) ScalaDoc Description
+
+5) ScalaDoc Description
 
   /**
    * Evidence that can be associated with an element.
 
    */
 
+
 6) Constructor(s)
 
 Each constructor should have a ScalaDoc header describing the purpose, parameters (if any), and return value (if any).
+
 
 7) Methods and Properties
 
 Each public method should have a ScalaDoc header describing the purpose, parameters (if any), and return value (if any). Each property should have a short comment describing its purpose.
 
-8)	Internal Formatting
+
+8) Internal Formatting
 
 Each file must follow the existing format established in files found in the project regarding indentation, placement of curly braces, use of case, naming convention, etc.
+
+
+9) Import Statement Conventions
+
+     a) Always use underscore, 
+     
+     b) Rename to resolve name conflicts, 
+     
+     c) Always use fully qualified package names
